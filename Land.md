@@ -12,6 +12,8 @@
 ![](https://raw.githubusercontent.com/Sotalbireo/hakoniwa/master/public/assets/img/land3.gif) | 村 | &nbsp;
 ![](https://raw.githubusercontent.com/Sotalbireo/hakoniwa/master/public/assets/img/land4.gif) | 町 | &nbsp;
 ![](https://raw.githubusercontent.com/Sotalbireo/hakoniwa/master/public/assets/img/land5.gif) | 都市 | &nbsp;
+![](https://raw.githubusercontent.com/Sotalbireo/hakoniwa/master/public/assets/img/FroCity.gif) | 海上都市 | &nbsp;
+![](https://raw.githubusercontent.com/Sotalbireo/hakoniwa/master/public/assets/img/SeaCity.gif) | 海底都市 | &nbsp;
 ![](https://raw.githubusercontent.com/Sotalbireo/hakoniwa/master/public/assets/img/land6.gif) | 森林 | &nbsp;
 ![](https://raw.githubusercontent.com/Sotalbireo/hakoniwa/master/public/assets/img/land7.gif) | 農場 | &nbsp;
 ![](https://raw.githubusercontent.com/Sotalbireo/hakoniwa/master/public/assets/img/land71.gif) | 農場 | &nbsp;
