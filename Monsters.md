@@ -2,7 +2,7 @@
 
 &nbsp; | 名前 | 制限Lv | HP | 報酬 | Exp | 能力・備考
 :---:|---|---|---:|---:|---:|---
-&nbsp;| いのら（♂） | Lv1 | 1-3 | 300 | 6 | 特殊能力なし <br>ポピュラー＆スタンダード
+![](https://raw.githubusercontent.com/Sotalbireo/hakoniwa/master/public/assets/img/monster1.gif) | いのら（♂） | Lv1 | 1-3 | 300 | 6 | 特殊能力なし <br>ポピュラー＆スタンダード
 &nbsp;| いのら（♀） | Lv1 | 1-2 | 200 | 5 | 特殊能力なし
 &nbsp;| サンジラ（♂） | Lv1 | 1-3 | 400 | 7 | 奇数ターン硬化
 &nbsp;| サンジラ（♀） | Lv1 | 1-2 | 300 | 6 | 奇数ターン硬化
